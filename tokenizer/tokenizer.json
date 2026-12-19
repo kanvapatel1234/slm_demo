@@ -1,0 +1,32 @@
+{
+  "vocab_size": 8192,
+  "special_ids": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "<bos>": 2,
+    "<eos>": 3,
+    "<user>": 4,
+    "<assistant>": 5,
+    "<system>": 6
+  },
+  "splits": {
+    "train": {
+      "documents": 458,
+      "words": 70395,
+      "tokens": 83619,
+      "tokens_per_word": 1.188
+    },
+    "validation": {
+      "documents": 18,
+      "words": 3030,
+      "tokens": 3721,
+      "tokens_per_word": 1.228
+    },
+    "test": {
+      "documents": 24,
+      "words": 3877,
+      "tokens": 4713,
+      "tokens_per_word": 1.216
+    }
+  }
+}

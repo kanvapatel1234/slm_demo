@@ -1,0 +1,36 @@
+{"questions":["What is Python?","Explain Python programming","What does Python mean in computing?"],"answer":"Python is a programming language."}
+{"questions":["What is a Python dictionary?","Explain dictionaries in Python","How does a Python dictionary store data?"],"answer":"A dictionary stores data in key and value pairs."}
+{"questions":["What is a Python list?","Explain lists in Python","How does a Python list work?"],"answer":"A list is an ordered collection that you can change."}
+{"questions":["What is a variable?","Explain a variable in programming","What are variables used for?"],"answer":"A variable is a name for a value."}
+{"questions":["What is a function?","Explain functions in programming","Why use a function in code?"],"answer":"A function is a reusable block of code."}
+{"questions":["What is a loop?","Explain loops in programming","Why use a loop?"],"answer":"A loop repeats a block of code."}
+{"questions":["What is HTML?","What is HTML used for?","Explain HTML"],"answer":"HTML describes the structure of a web page."}
+{"questions":["What is CSS?","What is CSS used for?","Explain CSS"],"answer":"CSS controls the appearance of a web page."}
+{"questions":["What is SQL?","What is SQL used for?","Explain SQL"],"answer":"SQL is a language for working with relational databases."}
+{"questions":["What is an API?","Explain APIs","What does an API do?"],"answer":"An API lets programs communicate with each other."}
+{"questions":["What is a database?","Explain databases","What is a database used for?"],"answer":"A database is an organized collection of data."}
+{"questions":["What is a CPU?","What does the CPU do?","Explain the CPU"],"answer":"The CPU runs instructions in a computer."}
+{"questions":["What is RAM?","What does RAM do?","Explain RAM"],"answer":"RAM is temporary working memory in a computer."}
+{"questions":["What is machine learning?","Explain machine learning","How does machine learning work?"],"answer":"Machine learning finds patterns in data to make predictions."}
+{"questions":["What is an SLM?","Explain a small language model","What does SLM stand for in AI?"],"answer":"An SLM is a small language model."}
+{"questions":["What is TensorFlow?","Explain TensorFlow","What is TensorFlow used for?"],"answer":"TensorFlow is a framework for machine learning."}
+{"questions":["What is a token in AI?","Explain language model tokens","What does a token mean in a language model?"],"answer":"A token is a unit of text a model processes."}
+{"questions":["What is a solar eclipse?","How does a solar eclipse happen?","What causes a solar eclipse?"],"answer":"The Moon passes between Earth and the Sun and blocks sunlight."}
+{"questions":["Why does bread rise?","Why does bread rise when we add yeast?","How does yeast make dough rise?"],"answer":"Yeast makes carbon dioxide gas that expands the dough."}
+{"questions":["Why is the sky blue?","What makes the sky blue?","Why does the sky look blue?"],"answer":"Air scatters blue light more than red light."}
+{"questions":["What is gravity?","Explain gravity","What does gravity do?"],"answer":"Gravity pulls objects with mass toward each other."}
+{"questions":["What is photosynthesis?","Explain photosynthesis","How do plants make food?"],"answer":"Plants use sunlight, water and carbon dioxide to make sugar."}
+{"questions":["What is evaporation?","Explain evaporation","What happens during evaporation?"],"answer":"Liquid turns into gas at its surface."}
+{"questions":["What is the chemical formula of water?","What is the formula for water?","How is water written in chemistry?"],"answer":"The chemical formula for water is H2O."}
+{"questions":["What planet is called the red planet?","Which planet is red?","Name the red planet"],"answer":"Mars is the red planet."}
+{"questions":["What is the largest planet in our solar system?","Which planet is biggest in the solar system?","Name the largest planet in our solar system"],"answer":"Jupiter is the largest planet in our solar system."}
+{"questions":["What is the capital of India?","Name the capital of India","Which city is the capital of India?"],"answer":"New Delhi is the capital of India."}
+{"questions":["What is the capital of France?","Name the capital of France","Which city is the capital of France?"],"answer":"Paris is the capital of France."}
+{"questions":["What is the capital of Japan?","Name the capital of Japan","Which city is the capital of Japan?"],"answer":"Tokyo is the capital of Japan."}
+{"questions":["What is the largest ocean?","Name the largest ocean","Which ocean is the biggest?"],"answer":"The Pacific Ocean is the largest ocean."}
+{"questions":["What is a prime number?","Explain prime numbers","What makes a number prime?"],"answer":"A prime number is a whole number above one with exactly two positive factors."}
+{"questions":["What is the area of a circle?","How do I calculate the area of a circle?","Give the formula for the area of a circle"],"answer":"The area is pi times the radius squared."}
+{"questions":["How many sides does a triangle have?","How many sides are in a triangle?","Count the sides of a triangle"],"answer":"A triangle has three sides."}
+{"questions":["What is the square root of 64?","Find the square root of 64","Calculate the square root of 64"],"answer":"The square root of 64 is 8."}
+{"questions":["Who are you?","What is your name?","Introduce yourself"],"answer":"I am NanoMind, a small language model trained locally."}
+{"questions":["Hello","Hi","Hey there"],"answer":"Hello! What would you like to learn?"}

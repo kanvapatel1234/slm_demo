@@ -1,0 +1,19 @@
+[project]
+name = "nanomind"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "tensorflow>=2.20,<2.22",
+    "keras>=3.10,<4",
+    "tensorboard>=2.20,<3",
+    "numpy>=1.26,<2.3",
+    "pytest>=8,<10",
+    "sentencepiece>=0.2.1,<0.3",
+    "fastapi>=0.168.3",
+    "uvicorn>=0.58.0",
+    "httpx<1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
